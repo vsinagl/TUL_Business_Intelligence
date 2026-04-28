@@ -1,0 +1,16 @@
+dealer_id,dealer_name,city,country,region
+1,Škoda Auto Praha Centrum,Prague,Czechia,Central Europe
+2,Škoda Auto Brno,Brno,Czechia,Central Europe
+3,Škoda Auto Bratislava,Bratislava,Slovakia,Central Europe
+4,Škoda Auto Wien Süd,Vienna,Austria,Central Europe
+5,Škoda Auto Wien Nord,Vienna,Austria,Central Europe
+6,Škoda Auto Salzburg,Salzburg,Austria,Central Europe
+7,Škoda Auto München,Munich,Germany,Western Europe
+8,Škoda Auto Berlin Mitte,Berlin,Germany,Western Europe
+9,Škoda Auto Hamburg,Hamburg,Germany,Western Europe
+10,Škoda Auto Frankfurt,Frankfurt,Germany,Western Europe
+11,Škoda Auto Warszawa,Warsaw,Poland,Central Europe
+12,Škoda Auto Kraków,Kraków,Poland,Central Europe
+13,Škoda Auto Budapest,Budapest,Hungary,Central Europe
+14,Škoda Auto Paris Est,Paris,France,Western Europe
+15,Škoda Auto Milano,Milan,Italy,Southern Europe

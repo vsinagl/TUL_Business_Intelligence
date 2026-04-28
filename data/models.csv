@@ -1,0 +1,12 @@
+trim_id,model_name,category,body_type,base_price_eur,fuel_type
+1,Fabia,Small Car,Hatchback,18500,Petrol
+2,Scala,Compact Car,Hatchback,22000,Petrol
+3,Kamiq,Small SUV,SUV,24500,Petrol
+4,Octavia,Compact Car,Liftback,27000,Petrol
+5,Octavia,Compact Car,Combi,28500,Diesel
+6,Karoq,Compact SUV,SUV,30000,Diesel
+7,Superb,Mid-size,Liftback,38000,Diesel
+8,Superb,Mid-size,Combi,39500,Diesel
+9,Kodiaq,Large SUV,SUV,42000,Diesel
+10,Enyaq,Compact SUV,SUV,45000,Electric
+11,Enyaq Coupé,Compact SUV,SUV-Coupe,48000,Electric
